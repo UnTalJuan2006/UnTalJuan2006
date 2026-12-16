@@ -50,16 +50,6 @@ Participo en el desarrollo de un ecosistema de soluciones para negocios que hoy 
 
 El objetivo en cada producto es el mismo: que funcione bien técnicamente y que resuelva una necesidad concreta del negocio.
 
----
-
-## 🧭 Cómo abordo los proyectos
-
-1. **Entender el problema.** Antes de escribir código, entiendo el proceso del negocio y a las personas que lo viven.
-2. **Diseñar con estructura.** Aplico Clean Architecture y principios SOLID para que el sistema sea fácil de mantener y de hacer crecer.
-3. **Construir lo necesario.** APIs REST, modelos de datos claros e interfaces que la gente realmente pueda usar.
-4. **Mantener y mejorar.** Un producto con clientes reales se cuida después de la entrega: correcciones, mejoras y nuevas funciones.
-
----
 
 ## 🛠️ Tecnologías y herramientas
 

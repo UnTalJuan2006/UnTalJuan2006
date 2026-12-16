@@ -1,9 +1,9 @@
-<h1 align="center">Juan Rojas</h1>
-
-<h3 align="center">Desarrollo de software · Ingeniería de sistemas · Productos SaaS</h3>
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Juan Rojas — Desarrollador de software, cofundador de RamGar Corporation" />
+</p>
 
 <p align="center">
-  Construyo tecnología para resolver problemas reales de los negocios.
+  <b>Construyo tecnología para resolver problemas reales de los negocios.</b>
 </p>
 
 <p align="center">

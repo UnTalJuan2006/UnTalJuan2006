@@ -56,7 +56,7 @@ El objetivo en cada producto es el mismo: que funcione bien técnicamente y que 
 **Backend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel" alt="C#, .NET, PHP, Laravel" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,python,django" alt="C#, .NET, PHP, Laravel, Python, Django" />
 </p>
 
 **Frontend**
@@ -76,6 +76,13 @@ El objetivo en cada producto es el mismo: que funcione bien técnicamente y que 
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode" alt="Git, GitHub, Visual Studio, VS Code" />
+</p>
+
+**IA para desarrollo**
+
+<p>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" height="48" />
+  <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=openaigym&logoColor=white" alt="Codex" height="48" />
 </p>
 
 **Conceptos y prácticas:** Entity Framework Core · API REST · Clean Architecture · Principios SOLID

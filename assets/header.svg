@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Juan Rojas — Desarrollador de software">
+  <title>Juan Rojas — Desarrollador de software</title>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace; }
+    .name { font-size: 76px; font-weight: 800; letter-spacing: -1.5px; }
+    .type { font-size: 25px; fill: #e6edf3; }
+    .prompt { font-size: 25px; fill: #D97757; font-weight: 700; }
+    .meta { font-size: 17px; fill: #8b949e; }
+    .code { font-size: 14.5px; fill: #c9d1d9; }
+    .k { fill: #ff7b72; } .p { fill: #79c0ff; } .s { fill: #a5d6ff; } .v { fill: #d2a8ff; }
+    .float1 { animation: f1 9s ease-in-out infinite; }
+    .float2 { animation: f2 11s ease-in-out infinite; }
+    @keyframes f1 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(60px,30px); } }
+    @keyframes f2 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(-70px,-25px); } }
+    .fade { animation: in 1.2s ease-out both; }
+    .fade2 { animation: in 1.2s .4s ease-out both; }
+    .card { animation: in 1.2s .8s ease-out both; }
+    @keyframes in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  </style>
+  <defs>
+    <linearGradient id="nameGrad" x1="0" x2="1">
+      <stop offset="0" stop-color="#FFB38A"/>
+      <stop offset=".5" stop-color="#D97757"/>
+      <stop offset="1" stop-color="#7AA2F7"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#D97757"/><stop offset="1" stop-color="#2F81F7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".045"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <clipPath id="frame"><rect width="1200" height="320" rx="18"/></clipPath>
+
+    <clipPath id="c0"><rect x="112" y="182" height="40" width="0">
+      <animate attributeName="width" dur="16.0s" repeatCount="indefinite"
+        values="0;0;375;375;0;0" keyTimes="0.0000;0.0000;0.1000;0.2188;0.2500;1.0000"/>
+    </rect></clipPath>
+    <clipPath id="c1"><rect x="112" y="182" height="40" width="0">
+      <animate attributeName="width" dur="16.0s" repeatCount="indefinite"
+        values="0;0;480;480;0;0" keyTimes="0.0000;0.2500;0.3500;0.4688;0.5000;1.0000"/>
+    </rect></clipPath>
+    <clipPath id="c2"><rect x="112" y="182" height="40" width="0">
+      <animate attributeName="width" dur="16.0s" repeatCount="indefinite"
+        values="0;0;405;405;0;0" keyTimes="0.0000;0.5000;0.6000;0.7188;0.7500;1.0000"/>
+    </rect></clipPath>
+    <clipPath id="c3"><rect x="112" y="182" height="40" width="0">
+      <animate attributeName="width" dur="16.0s" repeatCount="indefinite"
+        values="0;0;540;540;0;0" keyTimes="0.0000;0.7500;0.8500;0.9688;1.0000;1.0000"/>
+    </rect></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="#0d1117"/>
+    <circle class="float1" cx="230" cy="60" r="150" fill="#D97757" opacity=".32" filter="url(#blur)"/>
+    <circle class="float2" cx="1010" cy="290" r="170" fill="#2F81F7" opacity=".28" filter="url(#blur)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="319" rx="18" fill="none" stroke="#30363d"/>
+
+  <g class="fade">
+    <text x="80" y="78" class="mono meta">~/untaljuan2006 <tspan fill="#3fb950">●</tspan> main</text>
+    <text x="76" y="158" class="sans name" fill="url(#nameGrad)">Juan Rojas</text>
+    <rect x="80" y="176" width="300" height="3" rx="1.5" fill="url(#line)"/>
+  </g>
+
+  <g class="fade2">
+    <text x="80" y="212" class="mono prompt">&gt;</text>
+  <text clip-path="url(#c0)" x="112" y="212" class="mono type" textLength="375" lengthAdjust="spacingAndGlyphs">Desarrollador de software</text>
+  <text clip-path="url(#c1)" x="112" y="212" class="mono type" textLength="480" lengthAdjust="spacingAndGlyphs">Cofundador de RamGar Corporation</text>
+  <text clip-path="url(#c2)" x="112" y="212" class="mono type" textLength="405" lengthAdjust="spacingAndGlyphs">Construyendo productos SaaS</text>
+  <text clip-path="url(#c3)" x="112" y="212" class="mono type" textLength="540" lengthAdjust="spacingAndGlyphs">Estudiante de Ingeniería de Sistemas</text>
+    <rect y="190" width="12" height="28" fill="#D97757">
+      <animate attributeName="x" dur="16.0s" repeatCount="indefinite"
+        values="114;114;489;489;114;114;594;594;114;114;519;519;114;114;654;654;114;114" keyTimes="0.0000;0.0000;0.1000;0.2188;0.2500;0.2500;0.3500;0.4688;0.5000;0.5000;0.6000;0.7188;0.7500;0.7500;0.8500;0.9688;1.0000;1.0000"/>
+      <animate attributeName="opacity" dur="1s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;.5;.5;1"/>
+    </rect>
+    <text x="80" y="266" class="sans meta">Colombia  ·  SENA  ·  Politécnico Grancolombiano  ·  Backend &amp; SaaS</text>
+  </g>
+
+  <g class="card">
+    <rect x="724" y="52" width="432" height="216" rx="12" fill="#161b22" fill-opacity=".88" stroke="#30363d"/>
+    <circle cx="748" cy="74" r="6" fill="#ff5f57"/><circle cx="768" cy="74" r="6" fill="#febc2e"/><circle cx="788" cy="74" r="6" fill="#28c840"/>
+    <text x="1136" y="79" text-anchor="end" class="mono meta" style="font-size:13px">juan.ts</text>
+    <line x1="724" y1="94" x2="1156" y2="94" stroke="#30363d"/>
+    <text class="mono code">
+      <tspan x="748" y="126"><tspan class="k">const</tspan> <tspan class="v">juan</tspan> = {</tspan>
+      <tspan x="768" y="152"><tspan class="p">rol</tspan>: <tspan class="s">"Software Developer"</tspan>,</tspan>
+      <tspan x="768" y="178"><tspan class="p">empresa</tspan>: <tspan class="s">"RamGar Corporation"</tspan>,</tspan>
+      <tspan x="768" y="204"><tspan class="p">stack</tspan>: [<tspan class="s">"C#"</tspan>, <tspan class="s">".NET"</tspan>, <tspan class="s">"PHP"</tspan>, <tspan class="s">"Python"</tspan>],</tspan>
+      <tspan x="768" y="230"><tspan class="p">enfoque</tspan>: <tspan class="s">"problemas reales"</tspan>,</tspan>
+      <tspan x="748" y="254">};</tspan>
+    </text>
+  </g>
+</svg>

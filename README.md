@@ -80,9 +80,6 @@ Mi enfoque está en desarrollar productos que no solo funcionen técnicamente, s
 
 ---
 
-## 📊 GitHub Stats
-
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=UnTalJuan2006&show_icons=true&theme=tokyonight&hide_border=true&locale=es](https://github-readme-stats.vercel.app/api?username=UnTalJuan2006\&show_icons=true\&theme=tokyonight\&hide_border=true\&locale=es)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=UnTalJuan2006&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=UnTalJuan2006\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
